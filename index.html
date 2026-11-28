@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanyaporn Senanorit – Aspiring Data Analyst</title>
+<meta name="description" content="Portfolio of Tanyaporn Senanorit, Computer Science student at Khon Kaen University and aspiring data analyst.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f7f8; --surface:#ffffff; --ink:#15222b; --muted:#566670; --line:#d7dfe3;
+  --accent:#0b6e6e; --bar:#0b6e6e; --bar-hi:#c4560f; --focus:#c4560f;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Public Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10181d; --surface:#18232a; --ink:#e8eef1; --muted:#9fb0b9; --line:#2a3a43;
+    --accent:#4fc3c3; --bar:#4fc3c3; --bar-hi:#ff9a5c; --focus:#ff9a5c;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10181d; --surface:#18232a; --ink:#e8eef1; --muted:#9fb0b9; --line:#2a3a43;
+  --accent:#4fc3c3; --bar:#4fc3c3; --bar-hi:#ff9a5c; --focus:#ff9a5c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 1.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem;flex-wrap:wrap}
+header.top strong{font-family:var(--display);font-size:1.05rem}
+nav a{margin-left:1.25rem;color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+.hero{padding:3rem 0 3.5rem}
+h1{font:700 clamp(2.2rem,6vw,3.6rem)/1.08 var(--display);letter-spacing:-.02em;margin:0 0 1rem;max-width:18ch}
+.lead{font-size:1.15rem;color:var(--muted);max-width:56ch;margin:0 0 2rem}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin:0 0 2.5rem;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.5rem 1.5rem 1.25rem}
+.chart h2{font:600 1.05rem/1.3 var(--body);margin:0 0 .25rem}
+.chart p.sub{margin:0 0 1.25rem;color:var(--muted);font-size:.92rem}
+.row{display:grid;grid-template-columns:5.5rem 1fr 3.5rem;align-items:center;gap:.75rem;margin:.6rem 0;font-size:.95rem}
+.track{height:14px;background:var(--bg);border-radius:3px;overflow:hidden}
+.fill{height:100%;background:var(--bar);width:0;border-radius:3px;transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.row.hi .fill{background:var(--bar-hi)}
+.row .val{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.ready .fill{width:var(--w)}
+.chart .note{margin:1rem 0 0;font-size:.85rem;color:var(--muted)}
+section{padding:2.75rem 0;border-top:1px solid var(--line)}
+h2.sec{font:700 1.6rem/1.2 var(--display);margin:0 0 1.5rem;letter-spacing:-.01em}
+.proj{padding:0 0 2rem;margin:0 0 2rem;border-bottom:1px solid var(--line)}
+.proj:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.proj h3{font:700 1.3rem/1.3 var(--display);margin:0 0 .15rem}
+.proj .meta{color:var(--muted);font-size:.92rem;margin:0 0 .75rem}
+.proj ul{margin:.5rem 0 .9rem;padding-left:1.2rem}
+.proj li{margin:.3rem 0}
+.links a{margin-right:1.25rem;font-weight:600}
+.minor{display:grid;gap:1.75rem;grid-template-columns:1fr 1fr}
+.minor h3{font:700 1.1rem/1.3 var(--display);margin:0 0 .15rem}
+.skills{display:grid;grid-template-columns:11rem 1fr;gap:.9rem 1.5rem;margin:0}
+.skills dt{font-weight:600}
+.skills dd{margin:0;color:var(--muted)}
+.contact p{margin:.25rem 0}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+@media (max-width:640px){
+  .minor{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr;gap:.15rem}
+  .skills dd{margin-bottom:.8rem}
+  nav a{margin:0 1rem 0 0}
+  .row{grid-template-columns:4.6rem 1fr 3rem;gap:.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .fill{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>Tanyaporn Senanorit</strong>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>I turn messy data into decisions.</h1>
+      <p class="lead">I’m a Computer Science student at Khon Kaen University and an aspiring data analyst. I work in SQL and Python, and I like projects that end with a clear recommendation.</p>
+      <ul class="facts">
+        <li>Khon Kaen, Thailand</li>
+        <li>Graduating April 2028</li>
+        <li>Open to internships: 19 April – 11 June 2027, full-time</li>
+      </ul>
+
+      <figure class="chart" id="chart" style="margin:0" aria-labelledby="chart-title">
+        <h2 id="chart-title">Bookings made earlier get cancelled more often</h2>
+        <p class="sub">Cancellation rate by lead time, from my hotel booking analysis (119,390 bookings).</p>
+        <div class="row" style="--w:9.6%"><span>0–7 days</span><div class="track"><div class="fill"></div></div><span class="val">9.6%</span></div>
+        <div class="row" style="--w:27.9%"><span>8–30 days</span><div class="track"><div class="fill"></div></div><span class="val">27.9%</span></div>
+        <div class="row" style="--w:37.7%"><span>31–90 days</span><div class="track"><div class="fill"></div></div><span class="val">37.7%</span></div>
+        <div class="row" style="--w:44.7%"><span>91–180 days</span><div class="track"><div class="fill"></div></div><span class="val">44.7%</span></div>
+        <div class="row hi" style="--w:57%"><span>180+ days</span><div class="track"><div class="fill"></div></div><span class="val">57.0%</span></div>
+        <figcaption class="note">All bookings, before removing duplicate rows. With duplicates removed the 180+ day rate is 39.4%; the full write-up shows both versions.</figcaption>
+      </figure>
+    </div>
+
+    <section id="projects">
+      <h2 class="sec">Projects</h2>
+
+      <article class="proj">
+        <h3>Hotel booking cancellation analysis</h3>
+        <p class="meta">Python, pandas, scikit-learn, interactive dashboard</p>
+        <ul>
+          <li>Cleaned and analyzed 119K hotel bookings, and reported every finding on both the full data and the de-duplicated data.</li>
+          <li>Removed columns that leak the answer before modeling, then trained a Random Forest: 84.6% accuracy against a 72.5% baseline, 62.6% recall on cancellations (5-fold cross-validation).</li>
+          <li>Cancellations rise from about 10% for last-week bookings to 39–57% for bookings made 180+ days ahead.</li>
+        </ul>
+        <p class="links">
+          <a href="https://tanyapornsenanorit-code.github.io/hotel-booking-cancellation/">Open the dashboard</a>
+          <a href="https://github.com/tanyapornsenanorit-code/hotel-booking-cancellation">View code and write-up</a>
+        </p>
+      </article>
+
+      <article class="proj">
+        <h3>Costume rental web application</h3>
+        <p class="meta">PostgreSQL, Flyway, Spring Boot, Docker · Group project for Principles of Software Design and DBMS</p>
+        <ul>
+          <li>My part: database design and deployment.</li>
+          <li>Designed a normalized PostgreSQL schema of 7 tables with foreign keys, unique and check constraints, and indexes, documented in an ER diagram and data dictionary.</li>
+          <li>Managed 5 Flyway migrations including seed data, and built the rental, payment and shipment models with JPA entities, DTOs and mappers.</li>
+          <li>Containerized with Docker and deployed on Render with managed PostgreSQL.</li>
+        </ul>
+        <p class="links">
+          <a href="DEMO_URL">Live demo</a>
+          <a href="https://github.com/tanyapornsenanorit-code/Principle-project">View code</a>
+        </p>
+      </article>
+
+      <div class="minor">
+        <article>
+          <h3>PawRide</h3>
+          <p class="meta">Capstone proposal, in progress</p>
+          <p>Design of a pet-friendly ride and service platform: use cases, role-based access control and a relational data model.</p>
+        </article>
+        <article>
+          <h3>Cat marketplace app</h3>
+          <p class="meta">Android (Kotlin), team project</p>
+          <p>Marketplace screens with form validation, and real-time chat on Firebase Realtime Database.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="sec">Skills</h2>
+      <dl class="skills">
+        <dt>Data and databases</dt><dd>SQL, PostgreSQL, ER design and normalization, Excel and Google Sheets (XLOOKUP, pivot tables)</dd>
+        <dt>Analysis</dt><dd>Python (pandas, scikit-learn), statistics, data cleaning, charts and dashboards</dd>
+        <dt>Automation</dt><dd>Make.com, n8n, webhooks</dd>
+        <dt>Other tools</dt><dd>Java, C, Git, Docker, Figma</dd>
+        <dt>Languages</dt><dd>Thai (native), English (professional working)</dd>
+        <dt>Coursework</dt><dd>Database Management Systems and Design, Data Analytics and Application, Probability and Statistics, Data Structures, Analysis of Algorithms; Artificial Intelligence in progress</dd>
+      </dl>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="sec">Contact</h2>
+      <p>I’m looking for a data analyst internship for April to June 2027.</p>
+      <p><a href="mailto:tanyaporn.se@kkumail.com">tanyaporn.se@kkumail.com</a></p>
+      <p><a href="https://linkedin.com/in/tanyaporn-senanorit">LinkedIn</a> · <a href="https://github.com/tanyapornsenanorit-code">GitHub</a></p>
+    </section>
+  </main>
+
+  <footer>© Tanyaporn Senanorit</footer>
+</div>
+
+<script>
+(function(){
+  var chart = document.getElementById('chart');
+  function go(){ chart.classList.add('ready'); }
+  if (!('IntersectionObserver' in window)) { go(); return; }
+  var io = new IntersectionObserver(function(entries){
+    if (entries[0].isIntersecting) { go(); io.disconnect(); }
+  }, {threshold:0.3});
+  io.observe(chart);
+})();
+</script>
+</body>
+</html>
